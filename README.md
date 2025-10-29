@@ -1,1 +1,4 @@
-# fitness-pitch-25
+## Dependencies
+```
+$ pip install mediapipe opencv-python
+```
